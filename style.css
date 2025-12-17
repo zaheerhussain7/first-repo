@@ -1,0 +1,53 @@
+/* .container {
+    border: 10px solid red;
+    height: 500px;
+}
+
+.header {
+    border: 5px solid green;
+    position: sticky;
+    top: 50px;
+} */
+
+.container {
+    border: 10px solid gold;
+    flex-direction: row;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    /* flex-wrap: wrap; */
+    display: flex;
+    /* align-content: space-evenly; */
+    /* height: 1500px; */
+}
+
+.container div{
+    border: 5px solid red;
+    height: 200px;
+    width: 200px;
+}
+
+/* .box2 {
+    height: 300px;
+    width: 300px;
+} */
+
+/* flex container */
+/* flex item */
+/* order */
+.box1 {
+    order: 0;
+    /* flex-grow: 1; */
+    flex-shrink: 3;
+}
+
+/* .box2 {
+    order: 2;
+}
+
+.box3 {
+    order: 9;
+}
+
+.box4 {
+    order: 4;
+} */
